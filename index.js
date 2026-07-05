@@ -72,3 +72,6 @@ document.addEventListener("keydown", (e) => {
     update();
   }
 });
+
+added a double click copy result in index.js
+
